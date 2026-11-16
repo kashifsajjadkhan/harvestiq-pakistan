@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-11-16",
   "product": "S2MSI2A",
   "source": "Copernicus Data Space (Sentinel-2 L2A)",
   "method": "SCL-masked mean NDVI (SCL 4/5 only), >=20% clear pixels, 30-day lookback",
@@ -8,118 +8,118 @@
       "name": "Lahore",
       "lat": 31.55,
       "lon": 74.35,
-      "ndvi": 0.3925,
+      "ndvi": 0.2707,
       "prev_ndvi": 0.3925,
-      "date": "2026-11-07",
-      "clear_fraction": 1.0
+      "date": "2026-11-12",
+      "clear_fraction": 0.97
     },
     {
       "name": "Multan",
       "lat": 30.2,
       "lon": 71.47,
-      "ndvi": 0.0534,
+      "ndvi": 0.1067,
       "prev_ndvi": 0.0534,
-      "date": "2026-11-05",
+      "date": "2026-11-15",
       "clear_fraction": 1.0
     },
     {
       "name": "Faisalabad",
       "lat": 31.42,
       "lon": 73.08,
-      "ndvi": 0.1692,
+      "ndvi": 0.2243,
       "prev_ndvi": 0.1692,
-      "date": "2026-11-05",
-      "clear_fraction": 0.998
+      "date": "2026-11-15",
+      "clear_fraction": 0.997
     },
     {
       "name": "Bahawalpur",
       "lat": 29.4,
       "lon": 71.68,
-      "ndvi": 0.1429,
+      "ndvi": 0.1665,
       "prev_ndvi": 0.1429,
-      "date": "2026-11-05",
+      "date": "2026-11-15",
       "clear_fraction": 1.0
     },
     {
       "name": "Rahim Yar Khan",
       "lat": 28.42,
       "lon": 70.3,
-      "ndvi": 0.1673,
+      "ndvi": 0.1275,
       "prev_ndvi": 0.1673,
-      "date": "2026-11-08",
+      "date": "2026-11-10",
       "clear_fraction": 1.0
     },
     {
       "name": "Gujranwala",
       "lat": 32.15,
       "lon": 74.18,
-      "ndvi": 0.1042,
+      "ndvi": 0.0988,
       "prev_ndvi": 0.1042,
-      "date": "2026-11-07",
-      "clear_fraction": 0.99
+      "date": "2026-11-15",
+      "clear_fraction": 0.847
     },
     {
       "name": "Sialkot",
       "lat": 32.5,
       "lon": 74.53,
-      "ndvi": 0.2185,
+      "ndvi": 0.2261,
       "prev_ndvi": 0.2185,
-      "date": "2026-11-07",
+      "date": "2026-11-15",
       "clear_fraction": 1.0
     },
     {
       "name": "Sargodha",
       "lat": 32.08,
       "lon": 72.67,
-      "ndvi": 0.2099,
+      "ndvi": 0.2811,
       "prev_ndvi": 0.2099,
-      "date": "2026-11-05",
+      "date": "2026-11-15",
       "clear_fraction": 1.0
     },
     {
       "name": "Karachi",
       "lat": 24.86,
       "lon": 67.01,
-      "ndvi": 0.0996,
+      "ndvi": 0.0724,
       "prev_ndvi": 0.0996,
-      "date": "2026-11-08",
-      "clear_fraction": 0.999
+      "date": "2026-11-16",
+      "clear_fraction": 1.0
     },
     {
       "name": "Hyderabad",
       "lat": 25.4,
       "lon": 68.37,
-      "ndvi": 0.1291,
+      "ndvi": 0.1094,
       "prev_ndvi": 0.1291,
-      "date": "2026-11-08",
+      "date": "2026-11-13",
       "clear_fraction": 1.0
     },
     {
       "name": "Sukkur",
       "lat": 27.7,
       "lon": 68.86,
-      "ndvi": 0.1625,
+      "ndvi": 0.0883,
       "prev_ndvi": 0.1625,
-      "date": "2026-11-08",
-      "clear_fraction": 0.999
+      "date": "2026-11-10",
+      "clear_fraction": 0.998
     },
     {
       "name": "Larkana",
       "lat": 27.56,
       "lon": 68.22,
-      "ndvi": 0.1492,
+      "ndvi": 0.0765,
       "prev_ndvi": 0.1492,
-      "date": "2026-11-08",
+      "date": "2026-11-10",
       "clear_fraction": 1.0
     },
     {
       "name": "Peshawar",
       "lat": 34.01,
       "lon": 71.57,
-      "ndvi": 0.1773,
+      "ndvi": 0.178,
       "prev_ndvi": 0.1773,
-      "date": "2026-11-08",
-      "clear_fraction": 1.0
+      "date": "2026-11-10",
+      "clear_fraction": 0.999
     },
     {
       "name": "Swat",
@@ -134,18 +134,18 @@
       "name": "Quetta",
       "lat": 30.19,
       "lon": 67.0,
-      "ndvi": 0.0847,
+      "ndvi": 0.1156,
       "prev_ndvi": 0.0847,
-      "date": "2026-11-03",
-      "clear_fraction": 0.94
+      "date": "2026-11-16",
+      "clear_fraction": 1.0
     },
     {
       "name": "Turbat",
       "lat": 25.99,
       "lon": 63.05,
-      "ndvi": 0.1039,
+      "ndvi": 0.1189,
       "prev_ndvi": 0.1039,
-      "date": "2026-11-04",
+      "date": "2026-11-14",
       "clear_fraction": 1.0
     }
   ]
