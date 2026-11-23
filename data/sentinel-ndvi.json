@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-11-23",
   "product": "S2MSI2A",
   "source": "Copernicus Data Space (Sentinel-2 L2A)",
   "method": "SCL-masked mean NDVI (SCL 4/5 only), >=20% clear pixels, 30-day lookback",
@@ -8,144 +8,144 @@
       "name": "Lahore",
       "lat": 31.55,
       "lon": 74.35,
-      "ndvi": 0.2707,
-      "prev_ndvi": 0.3925,
-      "date": "2026-11-12",
-      "clear_fraction": 0.97
+      "ndvi": 0.4255,
+      "prev_ndvi": 0.2707,
+      "date": "2026-11-22",
+      "clear_fraction": 1.0
     },
     {
       "name": "Multan",
       "lat": 30.2,
       "lon": 71.47,
-      "ndvi": 0.1067,
-      "prev_ndvi": 0.0534,
-      "date": "2026-11-15",
+      "ndvi": 0.1286,
+      "prev_ndvi": 0.1067,
+      "date": "2026-11-20",
       "clear_fraction": 1.0
     },
     {
       "name": "Faisalabad",
       "lat": 31.42,
       "lon": 73.08,
-      "ndvi": 0.2243,
-      "prev_ndvi": 0.1692,
-      "date": "2026-11-15",
-      "clear_fraction": 0.997
+      "ndvi": 0.2303,
+      "prev_ndvi": 0.2243,
+      "date": "2026-11-20",
+      "clear_fraction": 1.0
     },
     {
       "name": "Bahawalpur",
       "lat": 29.4,
       "lon": 71.68,
-      "ndvi": 0.1665,
-      "prev_ndvi": 0.1429,
-      "date": "2026-11-15",
+      "ndvi": 0.1917,
+      "prev_ndvi": 0.1665,
+      "date": "2026-11-20",
       "clear_fraction": 1.0
     },
     {
       "name": "Rahim Yar Khan",
       "lat": 28.42,
       "lon": 70.3,
-      "ndvi": 0.1275,
-      "prev_ndvi": 0.1673,
-      "date": "2026-11-10",
+      "ndvi": 0.1464,
+      "prev_ndvi": 0.1275,
+      "date": "2026-11-23",
       "clear_fraction": 1.0
     },
     {
       "name": "Gujranwala",
       "lat": 32.15,
       "lon": 74.18,
-      "ndvi": 0.0988,
-      "prev_ndvi": 0.1042,
-      "date": "2026-11-15",
-      "clear_fraction": 0.847
+      "ndvi": 0.098,
+      "prev_ndvi": 0.0988,
+      "date": "2026-11-22",
+      "clear_fraction": 0.866
     },
     {
       "name": "Sialkot",
       "lat": 32.5,
       "lon": 74.53,
-      "ndvi": 0.2261,
-      "prev_ndvi": 0.2185,
-      "date": "2026-11-15",
+      "ndvi": 0.2058,
+      "prev_ndvi": 0.2261,
+      "date": "2026-11-22",
       "clear_fraction": 1.0
     },
     {
       "name": "Sargodha",
       "lat": 32.08,
       "lon": 72.67,
-      "ndvi": 0.2811,
-      "prev_ndvi": 0.2099,
-      "date": "2026-11-15",
+      "ndvi": 0.2537,
+      "prev_ndvi": 0.2811,
+      "date": "2026-11-20",
       "clear_fraction": 1.0
     },
     {
       "name": "Karachi",
       "lat": 24.86,
       "lon": 67.01,
-      "ndvi": 0.0724,
-      "prev_ndvi": 0.0996,
-      "date": "2026-11-16",
-      "clear_fraction": 1.0
+      "ndvi": 0.0931,
+      "prev_ndvi": 0.0724,
+      "date": "2026-11-23",
+      "clear_fraction": 0.997
     },
     {
       "name": "Hyderabad",
       "lat": 25.4,
       "lon": 68.37,
-      "ndvi": 0.1094,
-      "prev_ndvi": 0.1291,
-      "date": "2026-11-13",
+      "ndvi": 0.1373,
+      "prev_ndvi": 0.1094,
+      "date": "2026-11-23",
       "clear_fraction": 1.0
     },
     {
       "name": "Sukkur",
       "lat": 27.7,
       "lon": 68.86,
-      "ndvi": 0.0883,
-      "prev_ndvi": 0.1625,
-      "date": "2026-11-10",
+      "ndvi": 0.1386,
+      "prev_ndvi": 0.0883,
+      "date": "2026-11-23",
       "clear_fraction": 0.998
     },
     {
       "name": "Larkana",
       "lat": 27.56,
       "lon": 68.22,
-      "ndvi": 0.0765,
-      "prev_ndvi": 0.1492,
-      "date": "2026-11-10",
-      "clear_fraction": 1.0
+      "ndvi": 0.1454,
+      "prev_ndvi": 0.0765,
+      "date": "2026-11-23",
+      "clear_fraction": 0.999
     },
     {
       "name": "Peshawar",
       "lat": 34.01,
       "lon": 71.57,
-      "ndvi": 0.178,
-      "prev_ndvi": 0.1773,
-      "date": "2026-11-10",
-      "clear_fraction": 0.999
+      "ndvi": 0.1718,
+      "prev_ndvi": 0.178,
+      "date": "2026-11-23",
+      "clear_fraction": 0.945
     },
     {
       "name": "Swat",
       "lat": 35.22,
       "lon": 72.42,
-      "ndvi": 0.3512,
+      "ndvi": 0.1052,
       "prev_ndvi": 0.3512,
-      "date": "2026-11-08",
-      "clear_fraction": 0.317
+      "date": "2026-11-20",
+      "clear_fraction": 0.208
     },
     {
       "name": "Quetta",
       "lat": 30.19,
       "lon": 67.0,
-      "ndvi": 0.1156,
-      "prev_ndvi": 0.0847,
-      "date": "2026-11-16",
+      "ndvi": 0.1034,
+      "prev_ndvi": 0.1156,
+      "date": "2026-11-21",
       "clear_fraction": 1.0
     },
     {
       "name": "Turbat",
       "lat": 25.99,
       "lon": 63.05,
-      "ndvi": 0.1189,
-      "prev_ndvi": 0.1039,
-      "date": "2026-11-14",
+      "ndvi": 0.1272,
+      "prev_ndvi": 0.1189,
+      "date": "2026-11-19",
       "clear_fraction": 1.0
     }
   ]
